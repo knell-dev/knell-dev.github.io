@@ -4,6 +4,7 @@ toggle.addEventListener('click', () => {
   document.body.classList.toggle('dark-mode');
 });
 
+
 // 더보기 , 접근
 document.addEventListener('DOMContentLoaded', () => {
   const showMoreBtn = document.getElementById('showMoreBtn');
