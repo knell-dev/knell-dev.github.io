@@ -5,6 +5,7 @@ toggle.addEventListener('click', () => {
 });
 
 
+
 // 더보기 , 접근
 document.addEventListener('DOMContentLoaded', () => {
   const showMoreBtn = document.getElementById('showMoreBtn');

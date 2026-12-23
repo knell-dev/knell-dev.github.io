@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<!-- 최신본 2026-12-23 16:14 / 프로젝트 사진 18장 -->
+<!-- 최신본 2026-12-23 16:47 / 프로젝트 사진 18장 -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -52,6 +52,15 @@
       .profile-img { width: 100px; height: 100px; }
       .project-list .card, tr { break-inside: avoid; }
       h2 { break-after: avoid; }
+    }
+    /* 휴대폰·태블릿에서 경력 표를 세로로 표시 */
+    @media screen and (max-width: 991px) {
+      .career-table, .career-table tbody, .career-table tr, .career-table td { display: block; width: 100%; }
+      .career-table thead { display: none; }
+      .career-table tr { border: 1px solid #dee2e6; border-radius: 6px; padding: 10px 12px; margin-bottom: 10px; }
+      .career-table td { border: 0; padding: 2px 0; white-space: normal; }
+      .career-table td:first-child { font-weight: 700; }
+      .career-table td ul { margin-bottom: 0; }
     }
   </style>
 </head>
@@ -266,7 +275,7 @@
       <div class="card p-3">
         <h2>경력</h2>
         <div class="table-responsive">
-          <table class="table table-bordered align-middle mb-0">
+          <table class="career-table table table-bordered align-middle mb-0">
             <thead class="table-light">
               <tr>
                 <th>회사</th>
@@ -440,7 +449,7 @@
             <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
           </div>
           <div class="modal-body">
-            <p><strong>사용 기술:</strong> WordPress, PHP, JavaScript, jQuery, AJAX, WooCommerce, LearnPress, MariaDB, Apache, AWS EC2, Wordfence</p>
+            <p><strong>사용 기술:</strong> WordPress, PHP, JavaScript, jQuery, AJAX, MariaDB, Apache, AWS EC2</p>
 
             <h4>수강 진도 자동 기록</h4>
             <p><strong>문제 상황 :</strong> 수강생이 완료 버튼을 직접 눌러야만 진도가 기록돼 실제 수강 여부를 확인하기 어려웠습니다.</p>
