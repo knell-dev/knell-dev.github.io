@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<!-- 최신본 2026-12-23 17:30 / 프로젝트 사진 18장 -->
+<!-- 최신본 2026-12-23 17:40 / 프로젝트 사진 18장 -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -53,12 +53,15 @@
       .project-list .card, tr { break-inside: avoid; }
       h2 { break-after: avoid; }
     }
+    /* 경력 표: 제목 줄과 직무 칸까지 가운데 정렬 */
+    .career-table { word-break: keep-all; }
+    .career-table th, .career-table td:not(:last-child) { text-align: center; }
     /* 휴대폰·태블릿에서 경력 표를 세로로 표시 */
     @media screen and (max-width: 991px) {
       .career-table, .career-table tbody, .career-table tr, .career-table td { display: block; width: 100%; }
       .career-table thead { display: none; }
       .career-table tr { border: 1px solid #dee2e6; border-radius: 6px; padding: 10px 12px; margin-bottom: 10px; }
-      .career-table td { border: 0; padding: 2px 0; white-space: normal; }
+      .career-table td, .career-table td:not(:last-child) { border: 0; padding: 2px 0; white-space: normal; text-align: left; }
       .career-table td:first-child { font-weight: 700; }
       .career-table td ul { margin-bottom: 0; }
     }
@@ -338,7 +341,7 @@
       <!-- 학력 -->
       <div class="card p-3">
         <h2>학력</h2>
-        <table class="table table-bordered align-middle mb-0">
+        <table class="table table-bordered text-center align-middle mb-0">
           <thead class="table-light">
             <tr>
               <th>학교</th>
